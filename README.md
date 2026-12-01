@@ -58,7 +58,7 @@ Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente
 
 ```text
 TP3-IHC/
-├── README.md
+|
 └── design-interface/
     |
     ├── 1-mural-de-inspiracao/     # Imagens e fontes de referência visual
@@ -72,3 +72,5 @@ TP3-IHC/
     ├── 5-microinteracoes/         # Vídeos ou GIFs de microanimações e transições
     |
     └── 6-heuristicas-ux/          # Heurísticas de Nielsen, acessibilidade e signos metalinguísticos
+    |
+    └── README.md
