@@ -10,26 +10,33 @@
   </p>
 </div>
 
----
+
+
 
 ## 🎯 Sobre o Projeto e Objetivo do TP3
+
 
 O **YouTalking** é um aplicativo de Comunicação Aumentativa e Alternativa (CAA) contextual projetado para conectar pessoas não oralizadas ou com dificuldades expressivas a interlocutores leigos em ambientes cotidianos (**Hospital, Restaurante, Transporte e Social**).
 
 Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente (Matriz CSD, Personas PATHY, Metamensagem, Mapa de Objetivos, HTAs, Diagramas MoLIC e Sketches de Baixa Fidelidade) evoluem para uma **interface completa e navegável no Figma**, com foco em qualidade de uso, acessibilidade, comunicabilidade e consistência visual.
 
----
+
+
 
 ## 🎨 Protótipo Interativo (Figma Design)
+
+
 
 > 🔗 **Link do Protótipo Navegável:** [Acessar Protótipo Interativo no Figma](INSIRA_AQUI_O_LINK_PUBLICO_DO_FIGMA)  
 > *(O arquivo contém o fluxo separado de **Tutorial/Onboarding** no primeiro acesso e o **Fluxo Principal Interativo** de comunicação contextual, pareamento via QR Code e contingência offline).*
 
----
+
+
 
 ## 🌎 Índice Navegável das Etapas
 
-<br>
+
+
 
 ### 1. Design Interface
 
@@ -41,11 +48,12 @@ Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente
 - [5. Microinterações](Design-interface/5-microinteracoes.md)
 - [6. Heurísticas-UX](Design-interface/6-heuristicas-ux.md)
 
-<br>
 
----
+
+
 
 ## 🗂️ Resumo das Etapas do TP3
+
 
 | Etapa | Foco Principal | Entregáveis no Repositório |
 | :--- | :--- | :--- |
@@ -54,9 +62,11 @@ Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente
 | **03. Prototipação Interativa** | Navegabilidade, usabilidade e comunicabilidade | • Protótipo interativo no Figma (Onboarding + Fluxos)<br>• Microinterações e análise de Heurísticas/Acessibilidade |
 | **04. Apresentação e Discussão** | Demonstração prática da solução | • Apresentação em slides e navegação ao vivo no protótipo |
 
----
+
+
 
 ## 📁 Estrutura do Repositório
+
 
 ```
 TP3-IHC/
@@ -78,6 +88,5 @@ TP3-IHC/
     └── README.md
 
 ```
----
 
 
