@@ -31,27 +31,14 @@ Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente
 
 <br>
 
-### 1. Imersão
-
-- [1. Briefing com o Cliente](Design-IHC/01-imersao/1-briefing.md)
-- [2. Matriz CSD](Design-IHC/01-imersao/2-matriz-csd.md)
-- [3. Pesquisa Complementar com Usuários](Design-IHC/01-imersao/3-pesquisa-com-usuario.md)
-
-<br>
-
-### 2. Ideação
+### 1. Design Interface
 
 - [1. Personas (Método PATHY)](Design-IHC/02-ideacao/1-personas.md)
 - [2. Metamensagem (Engenharia Semiótica)](Design-IHC/02-ideacao/2-metamensagem.md)
 - [3. Mapa de Objetivos](Design-IHC/02-ideacao/3-mapas-de-objetivos.md)
 - [4. Análise Hierárquica de Tarefas (HTAs)](Design-IHC/02-ideacao/4-htas.md)
 - [5. Diagramas de Interação (MoLIC)](Design-IHC/02-ideacao/5-molic.md)
-
-<br>
-
-### 3. Prototipação
-
-- [1. Protótipos de Baixa Fidelidade (Sketches)](Design-IHC/03-prototipacao/1-sketches.md)
+- [6. Diagramas de Interação (MoLIC)](Design-IHC/02-ideacao/5-molic.md)
 
 <br>
 
