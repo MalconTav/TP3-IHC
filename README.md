@@ -11,9 +11,8 @@
 </div>
 
 
-
-
-## 🎯 Sobre o Projeto e Objetivo do TP3
+                        
+## 🎯 Sobre o Projeto e Objetivo do TP3 
 
 
 O **YouTalking** é um aplicativo de Comunicação Aumentativa e Alternativa (CAA) contextual projetado para conectar pessoas não oralizadas ou com dificuldades expressivas a interlocutores leigos em ambientes cotidianos (**Hospital, Restaurante, Transporte e Social**).
@@ -21,7 +20,7 @@ O **YouTalking** é um aplicativo de Comunicação Aumentativa e Alternativa (CA
 Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente (Matriz CSD, Personas PATHY, Metamensagem, Mapa de Objetivos, HTAs, Diagramas MoLIC e Sketches de Baixa Fidelidade) evoluem para uma **interface completa e navegável no Figma**, com foco em qualidade de uso, acessibilidade, comunicabilidade e consistência visual.
 
 
-
+                                                                                                                                                                                                                                
 
 ## 🎨 Protótipo Interativo (Figma Design)
 
