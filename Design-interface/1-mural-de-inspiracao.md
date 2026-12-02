@@ -2,7 +2,7 @@
 
 Este documento apresenta as referências visuais, estéticas e funcionais que orientam o design de interface do **YouTalking**, alinhando a identidade visual às necessidades de pessoas no espectro autista (TEA), usuários de Comunicação Aumentativa e Alternativa (CAA) e interlocutores leigos.
 
----
+
 
 ## 🧠 Conceito Estético e Experiência Desejada
 
@@ -13,7 +13,7 @@ Para atender tanto quem se expressa por pictogramas quanto quem precisa ler mens
 3. **Acolhimento e Inclusão:** Formas arredondadas, cores amigáveis e ilustrações humanizadas que comunicam empatia, autonomia e protagonismo ao usuário.
 4. **Ergonomia e Previsibilidade:** Elementos grandes, organizados em listas verticais e navegação inferior de fácil alcance, inspirados nos achados dos esboços de baixa fidelidade (Versão A).
 
----
+
 
 ## 🖼️ Painel Visual (Moodboard)
 
@@ -22,7 +22,7 @@ Para atender tanto quem se expressa por pictogramas quanto quem precisa ler mens
   <p><em>Figura 1 — Compilação de referências visuais, componentes de acessibilidade, cartões contextuais e fluxos de comunicação.</em></p>
 </div>
 
----
+
 
 ## 🔍 Análise das Referências Escolhidas
 
@@ -34,7 +34,7 @@ Para atender tanto quem se expressa por pictogramas quanto quem precisa ler mens
 | **Apps de Onboarding Guiado (ex.: Duolingo, Headspace)** | Telas de boas-vindas sequenciais com ilustrações vetoriais limpas, pouco texto por tela e indicadores de progresso na base. | Referência para as **5 telas de Onboarding**, apresentando o uso por figuras, o pareamento por QR Code e o modo offline de forma leve. |
 | **Leitura Rápida de QR Code (ex.: Apps Bancários / Pix)** | Enquadramento centralizado de câmera com instrução objetiva e alto contraste. | Modelo para a tela de **Pareamento de Sessão**, permitindo conectar comunicador e ouvinte em poucos segundos. |
 
----
+
 
 ## 🔗 Fontes de Referência
 
