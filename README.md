@@ -33,7 +33,7 @@ Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente
 
 ### 1. Design Interface
 
-- [1. Personas (Método PATHY)](Design-IHC/02-ideacao/1-personas.md)
+- [1. Personas (Método PATHY)](Design-interface/1-mural-de-inspiracao.md)
 - [2. Metamensagem (Engenharia Semiótica)](Design-IHC/02-ideacao/2-metamensagem.md)
 - [3. Mapa de Objetivos](Design-IHC/02-ideacao/3-mapas-de-objetivos.md)
 - [4. Análise Hierárquica de Tarefas (HTAs)](Design-IHC/02-ideacao/4-htas.md)
