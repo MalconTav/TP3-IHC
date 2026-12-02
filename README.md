@@ -27,19 +27,33 @@ Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente
 
 ---
 
-## 🌎 Índice Navegável da Documentação
+## 🌎 Índice Navegável das Etapas
 
-### 1. Identidade e Inspiração
-* [1.1. Mural de Inspiração](design-interface/1-mural-de-inspiracao/README.md) — *Referências visuais, estilo da interface e diretrizes do Material Design 3.*
+<br>
 
-### 2. Direção Visual
-* [2.1. Paleta de Cores e Tipografia](design-interface/2-paleta-tipografia/README.md) — *Significado das cores, testes de contraste (WebAIM) e hierarquia tipográfica.*
-* [2.2. Ícones, Ilustrações e Identidade](design-interface/3-icones-ilustracoes/README.md) — *Conceito do logotipo YouTalking, família de ícones e consistência semântica.*
+### 1. Imersão
 
-### 3. Prototipação Interativa e Qualidade de Uso
-* [3.1. Design Final e Fluxos (Figma)](design-interface/4-design-final/README.md) — *Telas exportadas (Onboarding e Fluxo Principal) e coerência com HTAs e MoLIC.*
-* [3.2. Microinterações](design-interface/5-microinteracoes/README.md) — *Vídeos e GIFs demonstrando transições de estado, feedbacks visuais e sonoros.*
-* [3.3. Heurísticas de Nielsen, UX e Acessibilidade](design-interface/6-heuristicas-ux/README.md) — *Avaliação heurística, critérios de acessibilidade e signos metalinguísticos.*
+- [1. Briefing com o Cliente](Design-IHC/01-imersao/1-briefing.md)
+- [2. Matriz CSD](Design-IHC/01-imersao/2-matriz-csd.md)
+- [3. Pesquisa Complementar com Usuários](Design-IHC/01-imersao/3-pesquisa-com-usuario.md)
+
+<br>
+
+### 2. Ideação
+
+- [1. Personas (Método PATHY)](Design-IHC/02-ideacao/1-personas.md)
+- [2. Metamensagem (Engenharia Semiótica)](Design-IHC/02-ideacao/2-metamensagem.md)
+- [3. Mapa de Objetivos](Design-IHC/02-ideacao/3-mapas-de-objetivos.md)
+- [4. Análise Hierárquica de Tarefas (HTAs)](Design-IHC/02-ideacao/4-htas.md)
+- [5. Diagramas de Interação (MoLIC)](Design-IHC/02-ideacao/5-molic.md)
+
+<br>
+
+### 3. Prototipação
+
+- [1. Protótipos de Baixa Fidelidade (Sketches)](Design-IHC/03-prototipacao/1-sketches.md)
+
+<br>
 
 ---
 
