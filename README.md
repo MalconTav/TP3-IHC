@@ -33,12 +33,12 @@ Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente
 
 ### 1. Design Interface
 
-- [1. Personas (Método PATHY)](Design-interface/1-mural-de-inspiracao.md)
-- [2. Metamensagem (Engenharia Semiótica)](Design-IHC/02-ideacao/2-metamensagem.md)
-- [3. Mapa de Objetivos](Design-IHC/02-ideacao/3-mapas-de-objetivos.md)
-- [4. Análise Hierárquica de Tarefas (HTAs)](Design-IHC/02-ideacao/4-htas.md)
-- [5. Diagramas de Interação (MoLIC)](Design-IHC/02-ideacao/5-molic.md)
-- [6. Diagramas de Interação (MoLIC)](Design-IHC/02-ideacao/5-molic.md)
+- [1. Mural de Inspiração](Design-interface/1-mural-de-inspiracao.md)
+- [2. Paleta-Tipografia](Design-interface/2-paleta-tipografia.md)
+- [3. Ícones-Ilustrações](Design-interface/3-icones-ilustracoes.md)
+- [4. Design Final](Design-interface/4-design-final.md)
+- [5. Microinterações](Design-interface/5-microinteracoes.md)
+- [6. Heurísticas-UX](Design-interface/6-heuristicas-ux.md)
 
 <br>
 
