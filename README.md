@@ -56,7 +56,7 @@ Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente
 
 ## 📁 Estrutura do Repositório
 
-```text
+```
 TP3-IHC/
 |
 └── design-interface/
@@ -74,3 +74,8 @@ TP3-IHC/
     └── 6-heuristicas-ux/          # Heurísticas de Nielsen, acessibilidade e signos metalinguísticos
     |
     └── README.md
+
+```
+---
+
+
