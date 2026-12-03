@@ -1,4 +1,4 @@
-# 🎨 2. Paleta de Cores e Tipografia — YouTalking
+# 🎨 Paleta de Cores e Tipografia — YouTalking
 
 Este documento define a direção visual de cores e tipografia do **YouTalking**, estruturada para garantir conforto sensorial a pessoas neurodivergentes (TEA), leitura instantânea por interlocutores leigos e conformidade com os critérios de acessibilidade da **WCAG 2.1 (níveis AA e AAA)** e do **Material Design 3**.
 
@@ -78,7 +78,7 @@ A escolha tipográfica combina quatro famílias gratuitas disponíveis no **Goog
 
 
 
-### 5. Escala Tipográfica (Hierarquia no Figma)
+### Escala Tipográfica (Hierarquia no Figma)
 
 | Estilo | Família | Peso | Tamanho | Altura de Linha | Uso no Aplicativo |
 | :--- | :--- | :--- | :---: | :---: | :--- |
