@@ -27,9 +27,6 @@ Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente
 
 
 > 🔗 **Link do Protótipo Navegável:** [Acessar Protótipo Interativo no Figma](INSIRA_AQUI_O_LINK_PUBLICO_DO_FIGMA)  
-> *(O arquivo contém o fluxo separado de **Tutorial/Onboarding** no primeiro acesso e o **Fluxo Principal Interativo** de comunicação contextual, pareamento via QR Code e contingência offline).*
-
-
 
 
 ## 🌎 Índice Navegável das Etapas
