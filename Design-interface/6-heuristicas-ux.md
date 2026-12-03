@@ -1,8 +1,8 @@
-# 🧪 6. Heurísticas de Nielsen, UX, Acessibilidade e Comunicabilidade — YouTalking
+# 🧪 Heurísticas de Nielsen, UX, Acessibilidade e Comunicabilidade — YouTalking
 
 Este documento apresenta a análise de qualidade de uso do protótipo final do **YouTalking**, detalhando a aplicação das **10 Heurísticas de Usabilidade de Nielsen**, os critérios de **acessibilidade (WCAG 2.1 e ergonomia motora/sensorial)** e as evidências de **comunicabilidade e signos metalinguísticos (Engenharia Semiótica)** presentes nas telas.
 
----
+
 
 ## 🧭 1. Heurísticas de Usabilidade de Nielsen
 
@@ -15,18 +15,18 @@ Cada tela do protótipo no Figma foi projetada para atender às 10 heurísticas 
 
 | # | Heurística de Nielsen | Onde e Como se Manifesta no YouTalking |
 | :---: | :--- | :--- |
-| **1** | **Visibilidade do estado do sistema** | • **Badge de conexão no topo:** Exibe `Online` (verde) ou `Offline` (âmbar) em tempo real.<br>• **Feedback multimodal:** Destaque visual no cartão de pictograma + ícone de alto-falante ativo durante a emissão de voz, e ondas sonoras animadas enquanto o microfone da IA capta a fala do atendente. |
-| **2** | **Correspondência entre o sistema e o mundo real** | • **Organização por ambientes reais:** Categorias nomeadas como *Hospital*, *Restaurante*, *Transporte* e *Social*, acompanhadas de pictogramas cotidianos e linguagem natural, sem jargões técnicos de fonoaudiologia ou computação. |
-| **3** | **Controle e liberdade do usuário** | • **Alternância de papel e contingência:** Possibilidade de trocar de contexto rapidamente, alternar entre pareamento via QR Code e *Tela Única Local*, corrigir/rejeitar interpretações da IA e retornar à tela anterior pelo botão de voltar ou barra inferior. |
-| **4** | **Consistência e padrões** | • **Padrão Material Design 3:** Uso uniforme de ícones (*Material Symbols Rounded*), mesma paleta semântica em todas as telas, botões primários sempre na base (zona do polegar) e estrutura idêntica de cartão (`Pictograma + Rótulo + Áudio`). |
-| **5** | **Prevenção de erros** | • **Alvos espaçados (Versão A):** Lista vertical com botões amplos que evitam toques acidentais.<br>• **Validação em tempo real:** Requisitos de senha exibidos durante o cadastro e modal de confirmação explícita antes de encerrar a sessão/sair da conta. |
-| **6** | **Reconhecimento em vez de memorização** | • **Pranchas visuais e sugestões:** O usuário não precisa lembrar frases ou navegar por menus profundos; os pictogramas visíveis, a *Sugestão por localização* e as *Rotinas salvas* deixam as opções prontas para reconhecimento imediato. |
-| **7** | **Flexibilidade e eficiência de uso** | • **Atalhos para usuários recorrentes:** Acesso direto a *Rotinas salvas*, campo de busca rápida no topo da Home e leitura instantânea de QR Code para iniciar conversas sem configurações repetitivas. |
-| **8** | **Estética e design minimalista** | • **Baixa carga cognitiva:** Fundos claros (`#F8FAFC`), espaçamento generoso e exibição apenas dos elementos essenciais para a tarefa atual, evitando sobrecarga sensorial em usuários no espectro autista (TEA). |
-| **9** | **Ajudar usuários a reconhecer, diagnosticar e recuperar-se de erros** | • **Contingência sem bloqueio:** Se a internet cair durante o uso, o sistema não exibe telas de erro técnico; ele ativa automaticamente o modo `Offline` com aviso claro e redireciona para os pacotes locais baixados. |
-| **10** | **Ajuda e documentação** | • **Onboarding e dicas contextuais:** Fluxo inicial de 5 telas ilustradas explicando o funcionamento do app e microtextos orientativos nas telas (ex.: *"Aponte a câmera para o código da outra pessoa"* no leitor de QR Code). |
+| **1** | **Visibilidade do status do sistema** | • **Indicador de progresso no Tutorial:** Os 4 pontos na base das telas de apresentação destacam em roxo a etapa atual (`1/4` a `4/4`), e o botão final muda de `Continuar` para `Vamos lá?` ao concluir a sequência.<br>• **Estado ativo na Autenticação:** No seletor superior, a opção `Entrar` possui preenchimento escuro ativo (diferenciando-a de `Criar conta`), e os campos de `E-mail` e `Senha` contam com bordas bem definidas que sinalizam as áreas de interação. |
+| **2** | **Correspondência entre o sistema e o mundo real** | • **Pictogramas cotidianos:** A tela *"Existem várias formas de falar"* exibe 4 ícones familiares (talheres/alimentação, hospital/saúde, ônibus/transporte e grupo de pessoas/social) acompanhados de linguagem natural (*"toque nas figuras e deixe o app falar por você"*).<br>• **Vocabulário convencional:** A tela de acesso utiliza termos conhecidos como `"E-mail"`, `"Senha"`, `"Entrar"` e `"Criar conta"`, tornando a navegação intuitiva sem jargões técnicos. |
+| **3** | **Controle e liberdade do usuário** | • **Navegação livre e atalho de saída:** A seta de retorno (`←`) no canto superior esquerdo permite voltar à tela anterior a qualquer momento, enquanto o botão `Pular` (em laranja no canto superior direito) permite avançar direto para o login sem percorrer todo o tutorial.<br>• **Recuperação de acesso:** A opção `"Esqueceu sua senha?"` permite recuperar a conta sem precisar criar um novo cadastro. |
+| **4** | **Consistência e padrões** | • **Identidade visual uniforme:** Uso consistente da paleta em tons de verde-petróleo (`#05665D` / `#084C4C`), laranja (`#F66B00`) e fundo claro (`#FAF8F6`) em todas as telas.<br>• **Padronização de componentes:** Botões primários em pílula na base (`Conhecer >`, `Continuar`, `Vamos lá?`, `Entrar`), campos `E-mail` e `Senha` com mesmas dimensões e bordas, e botões de autenticação externa (`Entrar com Google` e `Entrar com Apple`) seguindo o mesmo padrão visual. |
+| **5** | **Prevenção de erros** | • **Separação e rotulagem clara dos campos:** Os campos `E-mail` e `Senha` são bem espaçados e possuem rótulos posicionados diretamente acima de cada entrada, evitando confusão no preenchimento.<br>• **Alvos amplos e isolados:** Botões largos na base das telas reduzem toques acidentais durante o fluxo. |
+| **6** | **Reconhecimento em vez de memorização** | • **Rótulos persistentes:** Os nomes dos campos (`E-mail` e `Senha`) permanecem visíveis acima das áreas de digitação durante o preenchimento, sem exigir memorização.<br>• **Signos visuais reconhecíveis:** Os logotipos oficiais do **Google** e da **Apple** facilitam a identificação imediata das alternativas de login, e os pictogramas do logotipo **YouTalking** reforçam a proposta inclusiva do aplicativo. |
+| **7** | **Flexibilidade e eficiência de uso** | • **Múltiplas possibilidades de acesso:** O usuário pode autenticar-se por e-mail/senha ou agilizar a entrada via **Google** e **Apple**, além de alternar rapidamente entre `Entrar` e `Criar conta` no topo da tela.<br>• **Atalho para usuários recorrentes:** A opção `Pular` no tutorial permite ir diretamente para a autenticação. |
+| **8** | **Estética e design minimalista** | • **Baixa carga sensorial e cognitiva:** Distribuição limpa e centralizada dos elementos sobre fundo claro, com textos curtos (um conceito por tela no tutorial) e ausência de excesso de informações, mantendo uma aparência acolhedora e acessível. |
+| **9** | **Ajudar usuários a reconhecer, diagnosticar e recuperar-se de erros** | • **Suporte à falha de acesso:** O link `"Esqueceu sua senha?"` está posicionado em destaque laranja logo abaixo do campo de senha, facilitando a recuperação rápida em caso de erro de credencial.<br>• **Orientação preventiva de conexão:** A tela *"Funciona mesmo sem internet"* informa previamente como manter vocabulários e rotinas disponíveis caso ocorra falta de conexão. |
+| **10** | **Ajuda e documentação** | • **Tutorial guiado em 5 telas:** As telas iniciais (*"Bem-vindo!"*, *"Existem várias formas de falar"*, *"Dois aparelhos, uma conexão"*, *"Mais compreensão, menos barreiras"* e *"Funciona mesmo sem internet"*) funcionam como documentação visual objetiva para usuários de primeiro acesso, complementadas por identificações claras na tela de login. |
 
----
+
 
 ## ♿ 2. Considerações de Acessibilidade e UX Inclusiva
 
@@ -39,7 +39,7 @@ Por atender pessoas no espectro autista (TEA), usuários não oralizados e inter
 * **Personalização na Tela de Perfil:** Controles dedicados para aumentar o tamanho da fonte, ativar modo de alto contraste e gerenciar pacotes de voz/pictogramas offline.
 * **Textos Alternativos e Semântica:** Todos os pictogramas e ícones possuem descrições textuais equivalentes (*alt text* / rótulos acessíveis) compatíveis com leitores de tela nativos (TalkBack / VoiceOver).
 
----
+
 
 ## 💬 3. Comunicabilidade e Signos Metalinguísticos (Engenharia Semiótica)
 
