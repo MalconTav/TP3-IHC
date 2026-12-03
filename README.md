@@ -12,7 +12,7 @@
 
 
                         
-## 🎯 Sobre o Projeto e Objetivo do TP3 
+## 🎯 Sobre o Projeto 
 
 
 O **YouTalking** é um aplicativo de Comunicação Aumentativa e Alternativa (CAA) contextual projetado para conectar pessoas não oralizadas ou com dificuldades expressivas a interlocutores leigos em ambientes cotidianos (**Hospital, Restaurante, Transporte e Social**).
