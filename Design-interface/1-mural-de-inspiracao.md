@@ -23,7 +23,8 @@ Para atender tanto quem se expressa por pictogramas quanto quem precisa ler mens
 
 <div align="center">
 
-<img width="2560" height="1440" alt="Design sem nome" src="https://github.com/user-attachments/assets/6f952afd-5a4d-473b-b0a3-e72544a76b6a" />
+<img width="2560" height="1440" alt="Design sem nome (1)" src="https://github.com/user-attachments/assets/2e83200c-8a9b-45f9-9756-82dbf1d035db" />
+
 
 </div>
 
