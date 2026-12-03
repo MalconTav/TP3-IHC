@@ -2,7 +2,7 @@
 
 Este documento apresenta as referências visuais, estéticas e funcionais que orientam o design de interface do **YouTalking**, alinhando a identidade visual às necessidades de pessoas no espectro autista (TEA), usuários de Comunicação Aumentativa e Alternativa (CAA) e interlocutores leigos.
 
-
+<br>
 
 ## 🧠 Conceito Estético e Experiência Desejada
 
@@ -15,7 +15,9 @@ Para atender tanto quem se expressa por pictogramas quanto quem precisa ler mens
  **Acolhimento e Inclusão:** Formas arredondadas, cores amigáveis e ilustrações humanizadas que comunicam empatia, autonomia e protagonismo ao usuário.
  
  **Ergonomia e Previsibilidade:** Elementos grandes, organizados em listas verticais e navegação inferior de fácil alcance, inspirados nos achados dos esboços de baixa fidelidade (Versão A).
+
  
+<br>
 
 
 
@@ -28,7 +30,9 @@ Para atender tanto quem se expressa por pictogramas quanto quem precisa ler mens
 
 </div>
 
----
+
+<br>
+
 
 ## 🎨 Estratégia Cromática Extraída do Mural
 
@@ -39,6 +43,8 @@ O painel visual orientou a construção da paleta do **YouTalking** a partir do 
 3. **Neutros Claros e Superfícies Brancas (Legibilidade e Respiro Visual):** O predomínio de fundos off-white e cartões brancos garante alto contraste para textos escuros e pictogramas, permitindo que interlocutores leigos leiam mensagens instantaneamente sob diferentes condições de iluminação.
 4. **Harmonia Tonal e Contraste Graduado:** Os estudos de escalas cromáticas no centro inferior do painel demonstram a combinação de tons escuros (para textos e estados ativos) com tons suaves e pastel (para fundos de cartões e ícones), assegurando acessibilidade visual em toda a jornada.
 
+
+<br>
 
 
 ## 🔍 Análise das Referências Escolhidas
@@ -51,6 +57,8 @@ O painel visual orientou a construção da paleta do **YouTalking** a partir do 
 | **Telas de Autenticação em Turquesa e Categorias Coloridas** | Controle segmentado (`Login \| Register`) com destaque em **verde-turquesa** e cartões de categorias diferenciados por blocos de cor limpa. | Aplicado na tela **Entrar / Criar Conta** (seletor em pílula) e na distinção visual entre perfis (`Sou comunicador` vs. `Sou ouvinte`) e áreas de ação rápida. |
 | **Leitura Rápida de QR Code (Contraste Monocromático)** | Fundo neutro claro com **preto e branco de alto contraste** para leitura imediata de código QR e alternância simples entre escanear e exibir. | Modelo para as telas de **Pareamento via QR Code**, garantindo leitura rápida pela câmera sem interferência cromática. |
 
+
+<br>
 
 
 ## 🔗 Fontes de Referência
