@@ -7,7 +7,8 @@ Este documento apresenta a identidade visual (nome e logotipo) e o sistema icono
 ## 🏷️ Nome e Logotipo
 
 <div align="center">
-  <img src="logotipo-youtalking.png" width="260" alt="Logotipo Oficial do Aplicativo YouTalking" />
+  <img width="936" height="624" alt="Logo YouTalking de Comunicação Inclusiva" src="https://github.com/user-attachments/assets/b726ea1a-f229-4f33-b844-2bc3aaa59a07" />
+
   <p><em>Figura 1 — Logotipo oficial do YouTalking: comunicação inclusiva, modular e sem barreiras.</em></p>
 </div>
 
