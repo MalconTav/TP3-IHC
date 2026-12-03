@@ -44,7 +44,7 @@ Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente
 
 ## 🎨 Protótipo Interativo (Figma Design)
 
-> 🔗 **Link do Protótipo Navegável:** [Acessar Protótipo Interativo no Figma](INSIRA_AQUI_O_LINK_PUBLICO_DO_FIGMA)  
+> 🔗 **Link do Protótipo Navegável:** [Acessar Protótipo Interativo no Figma](https://www.figma.com/proto/Hxw1INAVq6Le57mtTIH7uB/Sem-t%C3%ADtulo?node-id=0-1&t=OhQQvriltPNfN0c6-1)  
 
 <br>
 
