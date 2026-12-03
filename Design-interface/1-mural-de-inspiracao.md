@@ -22,7 +22,9 @@ Para atender tanto quem se expressa por pictogramas quanto quem precisa ler mens
 ## 🖼️ Painel Visual (Moodboard)
 
 <div align="center">
-  <img src="mural-inspiracao.png" width="85%" alt="Mural de Inspiração do Aplicativo YouTalking" />
+
+
+
   <p><em>Figura 1 — Painel de referências visuais (MediFlow Healthcare UI, Material Design 3 e interfaces de CAA).</em></p>
 </div>
 
