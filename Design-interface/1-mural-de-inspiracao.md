@@ -23,7 +23,6 @@ Para atender tanto quem se expressa por pictogramas quanto quem precisa ler mens
 
 <div align="center">
   <img src="mural-inspiracao.png" width="85%" alt="Mural de Inspiração do Aplicativo YouTalking" />
-  <p><em>Figura 1 — Compilação de referências visuais, componentes de acessibilidade, cartões contextuais e fluxos de comunicação.</em></p>
 </div>
 
 
