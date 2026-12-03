@@ -28,6 +28,7 @@
 5. Endryw Silva Lucas
 6. Lucas Bina Paulo
 
+<br>
                         
 ## 🎯 Sobre o Projeto 
 
@@ -36,20 +37,16 @@ O **YouTalking** é um aplicativo de Comunicação Aumentativa e Alternativa (CA
 
 Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente (Matriz CSD, Personas PATHY, Metamensagem, Mapa de Objetivos, HTAs, Diagramas MoLIC e Sketches de Baixa Fidelidade) evoluem para uma **interface completa e navegável no Figma**, com foco em qualidade de uso, acessibilidade, comunicabilidade e consistência visual.
 
+<br>
 
-                                                                                                                                                                                                                                
 
 ## 🎨 Protótipo Interativo (Figma Design)
 
-
-
 > 🔗 **Link do Protótipo Navegável:** [Acessar Protótipo Interativo no Figma](INSIRA_AQUI_O_LINK_PUBLICO_DO_FIGMA)  
 
+<br>
 
 ## 🌎 Índice Navegável das Etapas
-
-
-
 
 ### 1. Design Interface
 
@@ -62,7 +59,7 @@ Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente
 - [6. Heurísticas-UX](Design-interface/6-heuristicas-ux.md)
 
 
-
+<br>
 
 
 ## 🗂️ Resumo das Etapas do TP3
@@ -76,6 +73,7 @@ Nesta etapa (**TP3 — Design de Interface**), os fluxos modelados anteriormente
 | **04. Apresentação e Discussão** | Demonstração prática da solução | • Apresentação em slides e navegação ao vivo no protótipo |
 
 
+<br>
 
 
 ## 📁 Estrutura do Repositório
