@@ -1,4 +1,4 @@
-# 📱 4. Design Final e Protótipo Interativo — YouTalking
+# 📱 Design Final e Protótipo Interativo — YouTalking
 
 Este documento apresenta o protótipo interativo de alta fidelidade desenvolvido no **Figma Design**, detalhando a arquitetura de telas, as transições configuradas e a coerência direta com os artefatos de modelagem produzidos anteriormente (Matriz CSD, Personas PATHY, Metamensagem, HTAs, Diagramas MoLIC e Sketches da Versão A).
 
@@ -15,7 +15,7 @@ No arquivo do Figma, a navegação está organizada em **dois fluxos independent
 
 ---
 
-## 🚀 1. Tutorial Inicial (Onboarding)
+## 🚀 Tutorial Inicial (Onboarding)
 
 Conforme diretriz de usabilidade para primeiros acessos, o **Tutorial (Onboarding)** está isolado em um fluxo próprio no Figma, permitindo visualizar a progressão sequencial e as interações de avanço entre as **5 telas introdutórias**:
 
@@ -34,7 +34,7 @@ Conforme diretriz de usabilidade para primeiros acessos, o **Tutorial (Onboardin
 
 ---
 
-## 🖥️ 2. Fluxo Principal e Telas do Design Final
+## 🖥️ Fluxo Principal e Telas do Design Final
 
 O fluxo principal consolida as decisões ergonômicas validadas nos *sketches* da **Versão A** (lista vertical com alvos amplos, navegação inferior ao alcance do polegar e ausência de atalhos que ocultem instruções críticas).
 
@@ -73,7 +73,7 @@ O fluxo principal consolida as decisões ergonômicas validadas nos *sketches* d
 
 ---
 
-## 🔄 3. Rastreabilidade: Coerência entre TP2 e Design Final
+## 🔄 Rastreabilidade: Coerência entre TP2 e Design Final
 
 A tabela abaixo demonstra como cada artefato modelado na etapa de concepção (TP2) foi materializado nas interações do protótipo no Figma:
 
