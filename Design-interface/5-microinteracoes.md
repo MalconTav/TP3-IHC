@@ -12,7 +12,7 @@ Este documento apresenta as microinterações projetadas no protótipo do **YouT
 * **Propósito em UX:** Comunica claramente em qual etapa da introdução o usuário está e quanto falta para acessar o aplicativo, evitando sensação de desorientação.
 
 <div align="center">
-  <img src="micro-01-onboarding.gif" width="320" alt="Microinteração de transição e progresso no Onboarding" />
+<img width="430" height="798" alt="Captura de tela 2026-12-03 122400" src="https://github.com/user-attachments/assets/6bce9a43-520c-41ac-8a51-efb16ef6043b" />
   <p><em>GIF 1 — Transição entre etapas e atualização do indicador de progresso no Onboarding.</em></p>
 </div>
 
@@ -24,7 +24,7 @@ Este documento apresenta as microinterações projetadas no protótipo do **YouT
 * **Propósito em UX:** Confirma visualmente a escolha antes do avanço e reduz erros de seleção em dispositivos móveis.
 
 <div align="center">
-  <img src="micro-02-selecao-perfil.gif" width="320" alt="Microinteração de seleção entre perfil comunicador e ouvinte" />
+<img width="448" height="798" alt="Captura de tela 2026-12-03 122452" src="https://github.com/user-attachments/assets/98d1e045-62f1-483d-88e4-86de3351d325" />
   <p><em>GIF 2 — Destaque visual e ativação de botão ao selecionar o papel de uso.</em></p>
 </div>
 
@@ -36,7 +36,8 @@ Este documento apresenta as microinterações projetadas no protótipo do **YouT
 * **Propósito em UX:** Garante ao usuário de CAA que seu toque foi registrado mesmo em ambientes barulhentos (como hospitais ou transportes), sincronizando estímulo visual e sonoro.
 
 <div align="center">
-  <img src="micro-03-pictograma-voz.gif" width="320" alt="Microinteração de toque em pictograma e emissão de áudio" />
+ <img width="438" height="790" alt="Captura de tela 2026-12-03 122631" src="https://github.com/user-attachments/assets/8038af93-7906-4194-8fb2-3f62234ca665" />
+
   <p><em>GIF 3 — Feedback tátil/visual no cartão de pictograma e indicação de saída de áudio.</em></p>
 </div>
 
@@ -48,7 +49,8 @@ Este documento apresenta as microinterações projetadas no protótipo do **YouT
 * **Propósito em UX:** Elimina dúvidas sobre o sucesso da conexão entre os dois aparelhos, agilizando o início do atendimento presencial.
 
 <div align="center">
-  <img src="micro-04-qrcode-pareamento.gif" width="320" alt="Microinteração de leitura de QR Code e confirmação de pareamento" />
+  <img width="412" height="786" alt="Captura de tela 2026-12-03 122709" src="https://github.com/user-attachments/assets/bdcbff2b-84a9-4b97-8ce4-d04de67ec45f" />
+
   <p><em>GIF 4 — Varredura e feedback positivo de pareamento entre dispositivos.</em></p>
 </div>
 
@@ -60,23 +62,13 @@ Este documento apresenta as microinterações projetadas no protótipo do **YouT
 * **Propósito em UX:** Indica claramente ao atendente leigo quando o sistema está ouvindo sua fala e quando a tradução visual já está pronta para o usuário de CAA.
 
 <div align="center">
-  <img src="micro-05-dialogo-ia.gif" width="320" alt="Microinteração de captação de voz e tradução em pictogramas com IA" />
+  <img width="342" height="750" alt="image" src="https://github.com/user-attachments/assets/db997bd1-a2e1-4853-8084-b3b34c49b9f0" />
+
   <p><em>GIF 5 — Animação de escuta ativa do microfone e exibição dos pictogramas traduzidos.</em></p>
 </div>
 
 <br>
 
-### 6. Alternância de Contingência (`Online` ↔ `Offline`)
-* **Gatilho:** Perda de conexão com a internet ou ativação manual do modo offline na barra inferior.
-* **Comportamento Visual:** O badge superior transiciona suavemente de Verde (`Online`) para Âmbar (`Offline` com ícone `cloud_off`), exibindo um aviso discreto no topo (*"Modo sem internet ativo — pacotes locais disponíveis"*) sem bloquear a tela atual.
-* **Propósito em UX:** Comunica uma ruptura de rede de forma calma e previsível, assegurando que o diálogo continue sem interrupções.
-
-<div align="center">
-  <img src="micro-06-modo-offline.gif" width="320" alt="Microinteração de transição para modo offline" />
-  <p><em>GIF 6 — Transição de status Online para Offline e ativação dos pacotes locais.</em></p>
-</div>
-
-<br>
 
 ## ♿ Critérios de Conforto Sensorial e Acessibilidade nas Animações
 
