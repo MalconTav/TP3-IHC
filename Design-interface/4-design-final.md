@@ -40,7 +40,8 @@ Conforme diretriz de usabilidade para primeiros acessos, o **Tutorial (Onboardin
 O fluxo principal consolida as decisões ergonômicas validadas nos *sketches* da **Versão A** (lista vertical com alvos amplos, navegação inferior ao alcance do polegar e ausência de atalhos que ocultem instruções críticas).
 
 <div align="center">
-  <img width="1920" height="1080" alt="MAPEAMENTO DE TELAS - HEURÍSTICAS DE NIELSEN pdf" src="https://github.com/user-attachments/assets/09941c6b-1d73-400a-82c3-f4d5debd00d9" />
+  <img width="1130" height="231" alt="image" src="https://github.com/user-attachments/assets/60df0a61-8f55-45e2-b585-e897b9e47e5b" /
+
   <p><em>Figura 2 — Mapa de telas e conexões interativas do fluxo principal no Figma Design.</em></p>
 </div>
 
@@ -70,7 +71,7 @@ O fluxo principal consolida as decisões ergonômicas validadas nos *sketches* d
 * **Perfil, Acessibilidade e Saída Segura (`09-perfil-acessibilidade.png`):** Controle de tamanho de fonte, ativação de alto contraste, gerenciamento de pacotes offline e modal de confirmação antes de encerrar a sessão.
 
 <div align="center">
-  <img src="grade-telas-finais.png" width="90%" alt="Telas Principais em Alta Fidelidade do YouTalking" />
+ <img width="1130" height="231" alt="image" src="https://github.com/user-attachments/assets/60df0a61-8f55-45e2-b585-e897b9e47e5b" /
   <p><em>Figura 3 — Detalhe das telas de Tela Inicial Contextual, Prancha de Pictogramas, Diálogo com IA e Modo Offline.</em></p>
 </div>
 
