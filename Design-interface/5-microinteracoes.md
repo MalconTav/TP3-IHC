@@ -1,4 +1,4 @@
-# ✨ 5. Microinterações e Microanimações — YouTalking
+# ✨  Microinterações e Microanimações — YouTalking
 
 Este documento apresenta as microinterações projetadas no protótipo do **YouTalking** no Figma Design. No contexto da Comunicação Aumentativa e Alternativa (CAA) e do Transtorno do Espectro Autista (TEA), cada microanimação foi planejada para **fornecer feedback imediato, orientar o olhar sem causar sobrecarga sensorial** e tornar o estado do sistema transparente tanto para o comunicador quanto para o interlocutor leigo.
 
