@@ -6,7 +6,7 @@ Este documento apresenta o protótipo interativo de alta fidelidade desenvolvido
 
 ## 🔗 Acesso ao Protótipo Interativo (Figma Design)
 
-> **Link do Protótipo Navegável:** [Abrir Protótipo Interativo do YouTalking no Figma](https://www.figma.com/design/Hxw1INAVq6Le57mtTIH7uB/Sem-t%C3%ADtulo?node-id=0-1&t=rKKXAciLyuxe23aX-1)  
+> **Link do Protótipo Navegável:** [Abrir Protótipo Interativo do YouTalking no Figma](https://www.figma.com/proto/Hxw1INAVq6Le57mtTIH7uB/Sem-t%C3%ADtulo?node-id=0-1&t=OhQQvriltPNfN0c6-1)  
 > *Permissão configurada: Qualquer pessoa com o link pode visualizar e interagir (`Anyone with the link can view`).*
 
 No arquivo do Figma, a navegação está organizada em **dois fluxos independentes** na aba *Prototype*:
