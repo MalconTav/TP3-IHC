@@ -2,9 +2,9 @@
 
 Este documento apresenta a identidade visual (nome e logotipo) e o sistema iconográfico do **YouTalking**, detalhando as escolhas estéticas, a consistência semântica entre as telas e a justificativa sob a ótica da **comunicabilidade (Engenharia Semiótica)**.
 
----
+<br>
 
-## 🏷️ Nome e Logotipo
+##  Nome e Logotipo
 
 <div align="center">
   <img width="936" height="624" alt="Logo YouTalking de Comunicação Inclusiva" src="https://github.com/user-attachments/assets/b726ea1a-f229-4f33-b844-2bc3aaa59a07" />
@@ -21,7 +21,7 @@ Este documento apresenta a identidade visual (nome e logotipo) e o sistema icono
 * **Signos de Inclusão e Diversidade:** Os módulos e ondas incorporam símbolos universais de acessibilidade, neurodiversidade (símbolo do infinito), escuta ativa, comunicação gestual, empatia (coração) e convivência social, representando diferentes perfis de usuários e interlocutores.
 * **Cores e Tipografia:** A combinação de cores vibrantes (azul, verde, roxo, laranja e magenta) expressa acolhimento, pluralidade e energia positiva, enquanto a tipografia **Nunito** (arredondada e limpa) transmite proximidade humana e fácil leitura.
 
-
+<br>
 
 ## 🎯 Família de Ícones de Interface (System Icons)
 
@@ -32,6 +32,8 @@ Para os controles de navegação e ações do sistema, foi adotada a biblioteca 
 2. **Alternância de Estado (`Outlined` vs. `Filled`):** Na barra de navegação inferior e nos filtros, ícones com contorno (*Outlined*) indicam itens inativos, enquanto ícones preenchidos (*Filled*) sinalizam a tela ou opção ativa no momento.
 3. **Redundância Multimodal (Ícone + Rótulo):** Nenhum ícone crítico é exibido isoladamente; todos são acompanhados de rótulo textual curto para garantir compreensão imediata por interlocutores leigos e usuários em alfabetização.
 
+<br>
+
 ## 🧩 Conjunto Visual de Ícones Principais
 
 <div align="center">
@@ -40,7 +42,7 @@ Para os controles de navegação e ações do sistema, foi adotada a biblioteca 
   <p><em>Figura 2 — Biblioteca visual dos 10 ícones centrais do YouTalking (Linha superior: Navegação e Contextos; Linha inferior: Pareamento, Voz/IA, Modo Offline e Acessibilidade).</em></p>
 </div>
 
----
+<br>
 
 ### Mapa de Consistência Semântica dos Ícones Principais
 
@@ -57,7 +59,7 @@ Para os controles de navegação e ações do sistema, foi adotada a biblioteca 
 | **09** | `cloud_off` (Nuvem Offline) | Cabeçalho / Pacotes Locais | Indicar operação sem internet e disponibilidade de pacotes locais baixados. | Badge em Laranja Terracota (`#C05600`) alertando modo offline ativo sem bloqueio de uso. |
 | **10** | `accessibility_new` (Acessibilidade) | Perfil / Configurações | Ajustar tamanho da fonte, alto contraste e velocidade da síntese de voz. | Aplica imediatamente as preferências visuais e sonoras em todas as telas. |
 
-
+<br>
 
 ## 🖼️ Pictogramas de CAA e Ilustrações
 
@@ -69,7 +71,7 @@ Para os controles de navegação e ações do sistema, foi adotada a biblioteca 
 * **Estilo Visual:** Ilustrações vetoriais *flat* minimalistas (baseadas na estética **unDraw** e adaptadas à paleta do YouTalking), utilizadas nas **5 telas de boas-vindas (Onboarding)**.
 * **Propósito:** Representar visualmente os conceitos centrais do sistema — *comunicação por figuras*, *pareamento entre dois celulares*, *tradução de voz por IA* e *funcionamento offline* — reduzindo a necessidade de textos longos no primeiro acesso.
 
----
+<br>
 
 ## 💬 Justificativa sob a Ótica da Comunicabilidade
 
@@ -79,7 +81,7 @@ Na **Engenharia Semiótica**, os ícones e ilustrações atuam como **signos est
 * **Redução de Ruídos Interpretativos:** A combinação de ícones contextuais (Hospital, Restaurante, Transporte, Social) organiza o vocabulário por ambiente, evitando erros comuns de interpretação (como apontar para um objeto genérico fora de contexto).
 * **Visibilidade de Estado e Contingência:** Ícones semânticos de status (`Online`, `Offline`, `Microfone Ativo`) informam continuamente o que o sistema está fazendo e quais recursos (como a IA online) estão disponíveis no momento.
 
----
+<br>
 
 ## 🔗 Fontes e Bibliotecas Utilizadas
 * **Material Symbols (Ícones de Interface):** [https://fonts.google.com/icons](https://fonts.google.com/icons)
