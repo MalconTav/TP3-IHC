@@ -8,10 +8,14 @@ Este documento apresenta as referências visuais, estéticas e funcionais que or
 
 Para atender tanto quem se expressa por pictogramas quanto quem precisa ler mensagens rapidamente em situações cotidianas (hospitais, restaurantes e transportes), a interface busca transmitir quatro sensações principais:
 
-1. **Calma Sensorial e Baixa Carga Cognitiva:** Uso de fundos claros, espaçamento generoso e ausência de animações agressivas ou excesso de informações simultâneas, evitando sobrecarga sensorial em usuários neurodivergentes.
-2. **Clareza Imediata e Legibilidade:** Tipografia limpa, alto contraste e hierarquia visual bem definida para que atendentes e interlocutores compreendam a mensagem em segundos, sem treinamento prévio.
-3. **Acolhimento e Inclusão:** Formas arredondadas, cores amigáveis e ilustrações humanizadas que comunicam empatia, autonomia e protagonismo ao usuário.
-4. **Ergonomia e Previsibilidade:** Elementos grandes, organizados em listas verticais e navegação inferior de fácil alcance, inspirados nos achados dos esboços de baixa fidelidade (Versão A).
+ **Calma Sensorial e Baixa Carga Cognitiva:** Uso de fundos claros, espaçamento generoso e ausência de animações agressivas ou excesso de informações simultâneas, evitando sobrecarga sensorial em usuários neurodivergentes.
+ 
+ **Clareza Imediata e Legibilidade:** Tipografia limpa, alto contraste e hierarquia visual bem definida para que atendentes e interlocutores compreendam a mensagem em segundos, sem treinamento prévio.
+ 
+ **Acolhimento e Inclusão:** Formas arredondadas, cores amigáveis e ilustrações humanizadas que comunicam empatia, autonomia e protagonismo ao usuário.
+ 
+ **Ergonomia e Previsibilidade:** Elementos grandes, organizados em listas verticais e navegação inferior de fácil alcance, inspirados nos achados dos esboços de baixa fidelidade (Versão A).
+ 
 
 
 
