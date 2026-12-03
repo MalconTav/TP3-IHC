@@ -23,6 +23,7 @@ Para atender tanto quem se expressa por pictogramas quanto quem precisa ler mens
 
 <div align="center">
 
+<img width="2560" height="1440" alt="Design sem nome" src="https://github.com/user-attachments/assets/6f952afd-5a4d-473b-b0a3-e72544a76b6a" />
 
 
   <p><em>Figura 1 — Painel de referências visuais (MediFlow Healthcare UI, Material Design 3 e interfaces de CAA).</em></p>
