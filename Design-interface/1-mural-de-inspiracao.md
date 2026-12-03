@@ -1,4 +1,4 @@
-# 🎨 1. Mural de Inspiração — YouTalking
+# 🎨 Mural de Inspiração — YouTalking
 
 Este documento apresenta as referências visuais, estéticas e funcionais que orientam o design de interface do **YouTalking**, alinhando a identidade visual às necessidades de pessoas no espectro autista (TEA), usuários de Comunicação Aumentativa e Alternativa (CAA) e interlocutores leigos.
 
