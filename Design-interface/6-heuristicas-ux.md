@@ -4,7 +4,7 @@ Este documento apresenta a análise de qualidade de uso do protótipo final do *
 
 
 
-## 🧭 1. Heurísticas de Usabilidade de Nielsen
+## 🧭 Heurísticas de Usabilidade de Nielsen
 
 Cada tela do protótipo no Figma foi projetada para atender às 10 heurísticas de Jakob Nielsen, garantindo fluidez tanto para usuários de Comunicação Aumentativa e Alternativa (CAA) quanto para interlocutores leigos sob pressão de tempo:
 
@@ -28,7 +28,7 @@ Cada tela do protótipo no Figma foi projetada para atender às 10 heurísticas 
 
 
 
-## ♿ 2. Considerações de Acessibilidade e UX Inclusiva
+## ♿ Considerações de Acessibilidade e UX Inclusiva
 
 Por atender pessoas no espectro autista (TEA), usuários não oralizados e interlocutores diversos, a interface incorpora critérios rigorosos de acessibilidade física, visual e cognitiva:
 
@@ -41,7 +41,7 @@ Por atender pessoas no espectro autista (TEA), usuários não oralizados e inter
 
 
 
-## 💬 3. Comunicabilidade e Signos Metalinguísticos (Engenharia Semiótica)
+## 💬 Comunicabilidade e Signos Metalinguísticos (Engenharia Semiótica)
 
 Sob a perspectiva da **Engenharia Semiótica**, a interface atua como preposto dos projetistas, comunicando continuamente ao usuário **como o sistema funciona, o que pode ser feito em cada tela e qual é o estado atual da interação** por meio de signos estáticos, dinâmicos e metalinguísticos:
 
