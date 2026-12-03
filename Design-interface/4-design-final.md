@@ -20,7 +20,7 @@ No arquivo do Figma, a navegação está organizada em **dois fluxos independent
 Conforme diretriz de usabilidade para primeiros acessos, o **Tutorial (Onboarding)** está isolado em um fluxo próprio no Figma, permitindo visualizar a progressão sequencial e as interações de avanço entre as **5 telas introdutórias**:
 
 <div align="center">
- <img width="1920" height="505" alt="image" src="https://github.com/user-attachments/assets/667b4b53-240b-49e6-9b5e-f31719ce6ac6" />
+ <img width="1130" height="231" alt="image" src="https://github.com/user-attachments/assets/60df0a61-8f55-45e2-b585-e897b9e47e5b" /
   <p><em>Figura 1 — Sequência completa das 6 telas do Tutorial (Onboarding) e conexões de navegação no Figma.</em></p>
 </div>
 
