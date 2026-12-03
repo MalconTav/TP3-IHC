@@ -2,7 +2,7 @@
 
 Este documento apresenta as microinterações projetadas no protótipo do **YouTalking** no Figma Design. No contexto da Comunicação Aumentativa e Alternativa (CAA) e do Transtorno do Espectro Autista (TEA), cada microanimação foi planejada para **fornecer feedback imediato, orientar o olhar sem causar sobrecarga sensorial** e tornar o estado do sistema transparente tanto para o comunicador quanto para o interlocutor leigo.
 
----
+<br>
 
 ## 🎬 Demonstrações das Microinterações
 
@@ -16,7 +16,7 @@ Este documento apresenta as microinterações projetadas no protótipo do **YouT
   <p><em>GIF 1 — Transição entre etapas e atualização do indicador de progresso no Onboarding.</em></p>
 </div>
 
----
+<br>
 
 ### 2. Seleção de Papel (`Sou comunicador` vs. `Sou ouvinte`)
 * **Gatilho:** Toque em um dos cartões de perfil na tela de personalização.
@@ -28,7 +28,7 @@ Este documento apresenta as microinterações projetadas no protótipo do **YouT
   <p><em>GIF 2 — Destaque visual e ativação de botão ao selecionar o papel de uso.</em></p>
 </div>
 
----
+<br>
 
 ### 3. Acionamento de Pictograma e Emissão de Voz (Feedback Multimodal)
 * **Gatilho:** Toque em qualquer cartão de pictograma dentro de uma prancha contextual (ex.: *Hospital* ou *Restaurante*).
@@ -40,7 +40,7 @@ Este documento apresenta as microinterações projetadas no protótipo do **YouT
   <p><em>GIF 3 — Feedback tátil/visual no cartão de pictograma e indicação de saída de áudio.</em></p>
 </div>
 
----
+<br>
 
 ### 4. Leitura de QR Code e Confirmação de Pareamento
 * **Gatilho:** Enquadramento do código QR do interlocutor na câmera do aplicativo.
@@ -52,7 +52,7 @@ Este documento apresenta as microinterações projetadas no protótipo do **YouT
   <p><em>GIF 4 — Varredura e feedback positivo de pareamento entre dispositivos.</em></p>
 </div>
 
----
+<br>
 
 ### 5. Escuta Ativa e Tradução Bidirecional com IA
 * **Gatilho:** Toque e manutenção (ou ativação) do botão de microfone (`Falar resposta`) pelo interlocutor.
@@ -64,7 +64,7 @@ Este documento apresenta as microinterações projetadas no protótipo do **YouT
   <p><em>GIF 5 — Animação de escuta ativa do microfone e exibição dos pictogramas traduzidos.</em></p>
 </div>
 
----
+<br>
 
 ### 6. Alternância de Contingência (`Online` ↔ `Offline`)
 * **Gatilho:** Perda de conexão com a internet ou ativação manual do modo offline na barra inferior.
@@ -76,7 +76,7 @@ Este documento apresenta as microinterações projetadas no protótipo do **YouT
   <p><em>GIF 6 — Transição de status Online para Offline e ativação dos pacotes locais.</em></p>
 </div>
 
----
+<br>
 
 ## ♿ Critérios de Conforto Sensorial e Acessibilidade nas Animações
 
