@@ -31,23 +31,32 @@ Para os controles de navegação e ações do sistema, foi adotada a biblioteca 
 2. **Alternância de Estado (`Outlined` vs. `Filled`):** Na barra de navegação inferior e nos filtros, ícones com contorno (*Outlined*) indicam itens inativos, enquanto ícones preenchidos (*Filled*) sinalizam a tela ou opção ativa no momento.
 3. **Redundância Multimodal (Ícone + Rótulo):** Nenhum ícone crítico é exibido isoladamente; todos são acompanhados de rótulo textual curto para garantir compreensão imediata por interlocutores leigos e usuários em alfabetização.
 
-### Mapa de Consistência Semântica dos Ícones Principais
+## 🧩 Conjunto Visual de Ícones Principais
 
-| Ícone (Material Symbols) | Componente / Tela | Intenção Comunicada ao Usuário | Feedback / Resposta do Sistema |
-| :--- | :--- | :--- | :--- |
-| `home` (Casa) | Barra de Navegação | Retornar à Tela Inicial de contextos e rotinas. | Ícone preenchido em Azul (`#1565C0`) e destaque no rótulo *Início*. |
-| `local_hospital` (Cruz Médica) | Contexto: Hospital | Acessar pranchas de sintomas, dor, exames e atendimento médico. | Abre a prancha contextual de saúde com vocabulário específico. |
-| `restaurant` (Talheres) | Contexto: Restaurante | Acessar pedidos de alimentação, bebidas, restrições e pagamento. | Abre a prancha contextual gastronômica. |
-| `directions_bus` (Ônibus) | Contexto: Transporte | Comunicar destino, parada, bilhetagem e solicitações em deslocamento. | Abre a prancha contextual de mobilidade urbana. |
-| `groups` (Pessoas) | Contexto: Social | Iniciar cumprimentos, apresentações e interações cotidianas. | Abre a prancha contextual de convivência social. |
-| `qr_code_scanner` (Leitor QR) | Tela Inicial / Pareamento | Conectar dois dispositivos para diálogo remoto/sem troca de aparelho. | Abre a câmera com guia de enquadramento e confirma conexão em verde. |
-| `record_voice_over` / `hearing` | Seleção de Perfil | Distinguir o papel de quem emite (`Sou comunicador`) e quem recebe (`Sou ouvinte`). | Destaca o cartão escolhido com borda ativa e adapta a interface ao papel. |
-| `mic` (Microfone) | Diálogo com IA | Captar a fala do interlocutor para tradução automática em pictogramas. | Animação de onda sonora ativa em Roxo (`#6A1B9A`) durante a escuta. |
-| `volume_up` (Alto-falante) | Cartões de Mensagem | Reproduzir em voz sintetizada a frase selecionada pelo comunicador. | Destaque visual no cartão durante a emissão do áudio. |
-| `cloud_off` / `download_done` | Cabeçalho / Pacotes | Indicar operação sem internet e disponibilidade de pacotes locais. | Badge em Âmbar (`#B45309`) alertando modo offline ativo sem bloqueio de uso. |
-| `accessibility_new` | Perfil / Configurações | Ajustar tamanho da fonte, alto contraste e velocidade da voz. | Aplica imediatamente as preferências visuais e sonoras nas telas. |
+<div align="center">
+ <img width="876" height="468" alt="image" src="https://github.com/user-attachments/assets/33896279-b3f0-4d04-a025-d32744ae52b1" />
+
+  <p><em>Figura 2 — Biblioteca visual dos 10 ícones centrais do YouTalking (Linha superior: Navegação e Contextos; Linha inferior: Pareamento, Voz/IA, Modo Offline e Acessibilidade).</em></p>
+</div>
 
 ---
+
+### Mapa de Consistência Semântica dos Ícones Principais
+
+| Posição na Grade | Ícone (Material Symbols) | Componente / Tela | Intenção Comunicada ao Usuário | Feedback / Resposta do Sistema |
+| :---: | :--- | :--- | :--- | :--- |
+| **01** | `home` (Casa) | Barra de Navegação | Retornar à Tela Inicial de contextos e rotinas. | Ícone preenchido em Esmeralda Petróleo (`#05665D`) e destaque no rótulo *Início*. |
+| **02** | `local_hospital` (Cruz Médica) | Contexto: Hospital | Acessar pranchas de sintomas, dor, exames e atendimento médico. | Abre a prancha contextual de saúde com vocabulário e frases rápidas específicas. |
+| **03** | `restaurant` (Talheres) | Contexto: Restaurante | Acessar pedidos de alimentação, bebidas, restrições e pagamento. | Abre a prancha contextual gastronômica. |
+| **04** | `directions_bus` (Ônibus) | Contexto: Transporte | Comunicar destino, parada, bilhetagem e solicitações em deslocamento. | Abre a prancha contextual de mobilidade urbana. |
+| **05** | `groups` (Pessoas) | Contexto: Social | Iniciar cumprimentos, apresentações e interações cotidianas. | Abre a prancha contextual de convivência social. |
+| **06** | `qr_code_scanner` (Leitor QR) | Tela Inicial / Pareamento | Conectar dois dispositivos para diálogo remoto sem precisar entregar o aparelho. | Abre a câmera com guia de enquadramento e confirma conexão em Ciano Luminoso (`#18C9CA`). |
+| **07** | `volume_up` (Alto-falante) | Cartões de Mensagem / CAA | Reproduzir em voz sintetizada a frase ou pictograma selecionado pelo comunicador. | Destaque visual no cartão em Esmeralda (`#05665D`) durante a emissão do áudio. |
+| **08** | `mic` (Microfone) | Diálogo com IA | Captar a fala do interlocutor para tradução automática em pictogramas. | Animação de onda sonora ativa em Laranja Vibrante (`#F66B00`) durante a escuta. |
+| **09** | `cloud_off` (Nuvem Offline) | Cabeçalho / Pacotes Locais | Indicar operação sem internet e disponibilidade de pacotes locais baixados. | Badge em Laranja Terracota (`#C05600`) alertando modo offline ativo sem bloqueio de uso. |
+| **10** | `accessibility_new` (Acessibilidade) | Perfil / Configurações | Ajustar tamanho da fonte, alto contraste e velocidade da síntese de voz. | Aplica imediatamente as preferências visuais e sonoras em todas as telas. |
+
+
 
 ## 🖼️ Pictogramas de CAA e Ilustrações
 
