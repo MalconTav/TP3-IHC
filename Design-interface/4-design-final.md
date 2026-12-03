@@ -20,8 +20,8 @@ No arquivo do Figma, a navegação está organizada em **dois fluxos independent
 Conforme diretriz de usabilidade para primeiros acessos, o **Tutorial (Onboarding)** está isolado em um fluxo próprio no Figma, permitindo visualizar a progressão sequencial e as interações de avanço entre as **5 telas introdutórias**:
 
 <div align="center">
-  <img src="fluxo-onboarding-figma.png" width="90%" alt="Fluxo Completo do Tutorial (Onboarding) no Figma" />
-  <p><em>Figura 1 — Sequência completa das 5 telas do Tutorial (Onboarding) e conexões de navegação no Figma.</em></p>
+ <img width="1920" height="505" alt="image" src="https://github.com/user-attachments/assets/667b4b53-240b-49e6-9b5e-f31719ce6ac6" />
+  <p><em>Figura 1 — Sequência completa das 6 telas do Tutorial (Onboarding) e conexões de navegação no Figma.</em></p>
 </div>
 
 | Tela | Título na Interface | Objetivo Comunicativo e Interação |
@@ -31,6 +31,7 @@ Conforme diretriz de usabilidade para primeiros acessos, o **Tutorial (Onboardin
 | **03** | **Dois aparelhos, uma conexão** | Demonstra o pareamento rápido via leitura de QR Code, permitindo que comunicador e atendente dialoguem sem precisar entregar o celular. |
 | **04** | **Mais compreensão, menos barreiras** | Explica a tradução bidirecional por Inteligência Artificial, que converte a fala do interlocutor em pictogramas na tela do comunicador. |
 | **05** | **Funciona mesmo sem internet** | Tranquiliza o usuário quanto à disponibilidade offline mediante pacotes locais baixados previamente, finalizando com o botão `Vamos lá!`. |
+| **06** | **Entrar ou Criar Conta** | Convida o usuário a realizar seu cadastro. |
 
 <br>
 
