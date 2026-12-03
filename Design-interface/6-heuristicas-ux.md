@@ -9,7 +9,8 @@ Este documento apresenta a análise de qualidade de uso do protótipo final do *
 Cada tela do protótipo no Figma foi projetada para atender às 10 heurísticas de Jakob Nielsen, garantindo fluidez tanto para usuários de Comunicação Aumentativa e Alternativa (CAA) quanto para interlocutores leigos sob pressão de tempo:
 
 <div align="center">
-  <img src="evidencias-heuristicas.png" width="90%" alt="Mapeamento visual das Heurísticas de Nielsen nas telas do YouTalking" />
+  <img width="1920" height="505" alt="image" src="https://github.com/user-attachments/assets/190c9af7-3758-43f7-bf24-1cf3f913caac" />
+
   <p><em>Figura 1 — Evidências visuais das heurísticas aplicadas na Tela Inicial, Prancha Contextual, Diálogo com IA e Perfil.</em></p>
 </div>
 
@@ -46,7 +47,8 @@ Por atender pessoas no espectro autista (TEA), usuários não oralizados e inter
 Sob a perspectiva da **Engenharia Semiótica**, a interface atua como preposto dos projetistas, comunicando continuamente ao usuário **como o sistema funciona, o que pode ser feito em cada tela e qual é o estado atual da interação** por meio de signos estáticos, dinâmicos e metalinguísticos:
 
 <div align="center">
-  <img src="signos-metalinguisticos.png" width="90%" alt="Evidências de signos metalinguísticos na interface do YouTalking" />
+  <img width="1920" height="505" alt="image" src="https://github.com/user-attachments/assets/70df5a8c-7d1e-44c3-8935-0ef815a5e1f7" />
+
   <p><em>Figura 2 — Exemplos de signos metalinguísticos que explicam regras de uso e estados do sistema ao usuário.</em></p>
 </div>
 
