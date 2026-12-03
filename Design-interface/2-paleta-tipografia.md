@@ -54,35 +54,46 @@ Os pares de cores utilizados em textos, botões e indicadores da interface foram
 
 *(Anexar nesta pasta as capturas de tela dos testes realizados em [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)).*
 
----
+
 
 ## 🔤 Tipografia
 
-A escolha tipográfica combina duas famílias gratuitas disponíveis no **Google Fonts**, selecionadas para equilibrar acolhimento visual e máxima legibilidade em telas móveis:
+A escolha tipográfica combina quatro famílias gratuitas disponíveis no **Google Fonts**, selecionadas para equilibrar identidade visual, conforto cognitivo e máxima legibilidade para usuários de CAA e interlocutores leigos[cite: 31]:
 
-### 1. Fonte Primária (Títulos e Destaques): **Nunito**
-* **Características:** Fonte sem serifa com terminais suavemente arredondados e proporções equilibradas.
-* **Justificativa:** Dialoga diretamente com os cantos arredondados do logotipo do **YouTalking** e dos cartões da interface, transmitindo proximidade e amigabilidade sem comprometer a nitidez dos títulos.
+### 1. Fonte Primária (Títulos e Cabeçalhos): **DM Sans**
+* **Características:** Fonte sem serifa geométrica de baixo contraste, com formas limpas, proporções equilibradas e excelente clareza em tamanhos médios e grandes.
+* **Justificativa:** Confere modernidade e organização visual aos títulos das telas (*Tutorial*, *Home*, *Contextos*), dialogando com os cantos arredondados dos cartões sem adicionar ruído visual.
 
-### 2. Fonte Secundária (Corpo de Texto, Pictogramas e Interface): **Inter**
-* **Características:** Fonte sem serifa projetada especificamente para interfaces digitais, com altura-x elevada, espaçamento generoso e clara distinção entre caracteres semelhantes (como `I`, `l` e `1`).
-* **Justificativa:** Garante leitura rápida e sem ambiguidades tanto para usuários de CAA quanto para interlocutores leigos que precisam ler frases curtas em ambientes movimentados.
+### 2. Fonte de Acessibilidade e Diálogo (CAA e Leitura Rápida): **Atkinson Hyperlegible**
+* **Características:** Desenvolvida especificamente para maximizar a distinção entre caracteres semelhantes (como `I`, `l`, `1` e `0`, `O`), com formas abertas e espaçamento otimizado para baixa visão e processamento cognitivo.
+* **Justificativa:** É o pilar de inclusão tipográfica do aplicativo, aplicada nos **rótulos dos pictogramas**, na barra de **Ação Rápida** e nas **frases de diálogo**, garantindo leitura instantânea e sem ambiguidades tanto para usuários neurodivergentes quanto para atendentes.
 
-### 3. Escala Tipográfica (Hierarquia no Figma)
+### 3. Fonte de Interface e Controles (UI): **Inter**
+* **Características:** Fonte sem serifa projetada para interfaces digitais, com altura-x elevada e alta nitidez em elementos pequenos.
+* **Justificativa:** Utilizada nos campos de formulário (*Login* e *Cadastro*), botões de ação, indicadores de status (`Online`/`Offline`) e rótulos da barra de navegação inferior.
+
+### 4. Fonte de Apoio Editorial e Destaque Humanizado: **Bitter**
+* **Características:** Fonte serifada contemporânea (*slab serif* suave) projetada especificamente para leitura confortável em telas digitais.
+* **Justificativa:** Empregada de forma pontual em citações de acolhimento, mensagens de boas-vindas e destaques informativos do tutorial, trazendo um tom mais humano e empático à comunicação.
+
+
+
+### 5. Escala Tipográfica (Hierarquia no Figma)
 
 | Estilo | Família | Peso | Tamanho | Altura de Linha | Uso no Aplicativo |
 | :--- | :--- | :--- | :---: | :---: | :--- |
-| **Display / Onboarding** | Nunito | ExtraBold (`800`) | `28 px` | `36 px` | Títulos das telas de boas-vindas (Onboarding) |
-| **Título de Tela (H1)** | Nunito | Bold (`700`) | `24 px` | `32 px` | Cabeçalhos principais (ex.: *"Olá, Andrey"*, *"Escolha o contexto"*) |
-| **Título de Seção (H2)** | Nunito | Bold (`700`) | `20 px` | `28 px` | Categorias de contexto (Hospital, Restaurante, Transporte, Social) |
-| **Frase de Diálogo** | Inter | SemiBold (`600`) | `18 px` | `26 px` | Texto exibido na barra de *Ação Rápida* e diálogo com IA |
-| **Corpo e Botões** | Inter | Medium (`500`) | `16 px` | `24 px` | Rótulos de botões principais, campos de formulário e instruções |
-| **Rótulo de Pictograma** | Inter | SemiBold (`600`) | `14 px` | `20 px` | Legenda direta abaixo de cada figura nas pranchas de CAA |
+| **Display / Onboarding** | DM Sans | Bold (`700`) | `28 px` | `36 px` | Títulos das telas de boas-vindas (*Tutorial 00–03*) |
+| **Título de Tela (H1)** | DM Sans | Bold (`700`) | `24 px` | `32 px` | Cabeçalhos principais (ex.: *"Olá, Andrey"*, *"Escolha o contexto"*) |
+| **Título de Seção (H2)** | DM Sans | SemiBold (`600`) | `20 px` | `28 px` | Categorias de contexto (*Hospital*, *Restaurante*, *Transporte*, *Social*) |
+| **Frase de Diálogo / CAA** | Atkinson Hyperlegible | Bold (`700`) | `18 px` | `26 px` | Texto exibido na barra de *Ação Rápida* e diálogo bidirecional com IA |
+| **Destaque Humanizado** | Bitter | Medium (`500`) | `16 px` | `24 px` | Mensagens acolhedoras de apoio e subtítulos conceituais no onboarding |
+| **Corpo e Botões (UI)** | Inter | Medium (`500`) | `16 px` | `24 px` | Rótulos de botões principais, campos de formulário e instruções |
+| **Rótulo de Pictograma** | Atkinson Hyperlegible | Bold (`700`) | `14 px` | `20 px` | Legenda direta nos cartões de comunicação rápida (ex.: *"QUERO ÁGUA"*) |
 | **Legenda / Status** | Inter | Regular (`400`) | `12 px` | `16 px` | Indicadores `Online/Offline`, dicas auxiliares e barra de navegação |
 
----
 
 ## 🔗 Referências Técnicas
+
 * **WebAIM Contrast Checker:** [https://webaim.org/resources/contrastchecker/](https://webaim.org/resources/contrastchecker/)
 * **Material Design 3 — Color & Typography:** [https://m3.material.io/styles/typography/overview](https://m3.material.io/styles/typography/overview)
 * **Google Fonts (Nunito & Inter):** [https://fonts.google.com/](https://fonts.google.com/)
