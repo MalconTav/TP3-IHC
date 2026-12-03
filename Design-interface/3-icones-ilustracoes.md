@@ -1,4 +1,4 @@
-# 🧩 3. Nome, Logotipo, Ícones e Ilustrações — YouTalking
+# 🧩 Nome, Logotipo, Ícones e Ilustrações — YouTalking
 
 Este documento apresenta a identidade visual (nome e logotipo) e o sistema iconográfico do **YouTalking**, detalhando as escolhas estéticas, a consistência semântica entre as telas e a justificativa sob a ótica da **comunicabilidade (Engenharia Semiótica)**.
 
@@ -12,16 +12,16 @@ Este documento apresenta a identidade visual (nome e logotipo) e o sistema icono
   <p><em>Figura 1 — Logotipo oficial do YouTalking: comunicação inclusiva, modular e sem barreiras.</em></p>
 </div>
 
-### 1. Conceito do Nome: **YouTalking**
+###  Conceito do Nome: **YouTalking**
 * **Significado:** A junção das palavras em inglês *You* ("Você") e *Talking* ("Falando") coloca o usuário no centro da interação, comunicando diretamente a proposta de **protagonismo, voz ativa e autonomia** para pessoas não oralizadas ou com dificuldades expressivas.
 * **Proposta Semântica:** Reforça que o aplicativo não fala *pelo* usuário de forma passiva, mas funciona como uma ponte para que *ele mesmo* se expresse e seja compreendido em qualquer ambiente.
 
-### 2. Conceito Visual e Semântico do Logotipo
+###  Conceito Visual e Semântico do Logotipo
 * **Forma (Alto-Falante Modular e Ondas Sonoras):** O símbolo principal representa um megafone/alto-falante estilizado composto por **blocos coloridos de cantos arredondados**, que fazem alusão direta às **pranchas e cartões de Comunicação Aumentativa e Alternativa (CAA)**. A partir dele, projetam-se ondas sonoras dinâmicas que simbolizam a mensagem alcançando o interlocutor com clareza.
 * **Signos de Inclusão e Diversidade:** Os módulos e ondas incorporam símbolos universais de acessibilidade, neurodiversidade (símbolo do infinito), escuta ativa, comunicação gestual, empatia (coração) e convivência social, representando diferentes perfis de usuários e interlocutores.
 * **Cores e Tipografia:** A combinação de cores vibrantes (azul, verde, roxo, laranja e magenta) expressa acolhimento, pluralidade e energia positiva, enquanto a tipografia **Nunito** (arredondada e limpa) transmite proximidade humana e fácil leitura.
 
----
+
 
 ## 🎯 Família de Ícones de Interface (System Icons)
 
@@ -61,11 +61,11 @@ Para os controles de navegação e ações do sistema, foi adotada a biblioteca 
 
 ## 🖼️ Pictogramas de CAA e Ilustrações
 
-### 1. Pictogramas de Comunicação (Pranchas Contextuais)
+###  Pictogramas de Comunicação (Pranchas Contextuais)
 * **Estilo Visual:** Figuras objetivas, de alto contraste, com fundo neutro branco, contorno escuro definido e foco exclusivo na ação ou objeto representado (sem elementos decorativos que distraiam o olhar).
 * **Estrutura do Cartão:** Cada unidade comunicativa combina **Pictograma centralizado + Palavra/Frase curta na base + Saída de áudio ao toque**, inspirada no padrão internacional **ARASAAC** e otimizada para leitura rápida tanto pelo comunicador quanto pelo interlocutor.
 
-### 2. Ilustrações Vetoriais (Fluxo de Onboarding)
+###  Ilustrações Vetoriais (Fluxo de Onboarding)
 * **Estilo Visual:** Ilustrações vetoriais *flat* minimalistas (baseadas na estética **unDraw** e adaptadas à paleta do YouTalking), utilizadas nas **5 telas de boas-vindas (Onboarding)**.
 * **Propósito:** Representar visualmente os conceitos centrais do sistema — *comunicação por figuras*, *pareamento entre dois celulares*, *tradução de voz por IA* e *funcionamento offline* — reduzindo a necessidade de textos longos no primeiro acesso.
 
