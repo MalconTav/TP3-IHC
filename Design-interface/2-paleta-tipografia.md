@@ -2,12 +2,14 @@
 
 Este documento define a direção visual de cores e tipografia do **YouTalking**, estruturada para garantir conforto sensorial a pessoas neurodivergentes (TEA), leitura instantânea por interlocutores leigos e conformidade com os critérios de acessibilidade da **WCAG 2.1 (níveis AA e AAA)** e do **Material Design 3**.
 
----
 
-## 🌈 Paleta de Cores
+<br>
+
+
+##  Paleta de Cores
 
 <div align="center">
-  <img width="2560" height="1592" alt="image" src="https://github.com/user-attachments/assets/3822ab51-fd8f-405b-ab3c-d09fad5fbbce" />
+  <img width="760" height="492" alt="image" src="https://github.com/user-attachments/assets/3822ab51-fd8f-405b-ab3c-d09fad5fbbce" />
 
   <p><em>Figura 1 — Paleta cromática oficial do YouTalking: escala de verdes-petróleo/ciano (base comunicativa e acolhimento) e escala de laranjas quentes sobre fundo off-white (ações e destaques).</em></p>
 </div>
@@ -32,7 +34,9 @@ A paleta foi construída a partir de uma **harmonia complementar entre tons frio
 | **Apoio Quente** | **Tangerina Suave** | `#FC953E` | `252, 149, 62` | Oferece calor humano e leveza sem agressividade visual. Usado em ilustrações, estados de *hover*/seleção suave e realces secundários nos cartões. |
 | **Fundo Base** | **Branco Quente Suave** | `#FAF8F6` | `250, 248, 246` | Fundo geral das telas; substitui o branco puro (`#FFFFFF`) por uma tonalidade levemente acolhedora que reduz o reflexo excessivo e melhora o conforto sensorial em uso prolongado. |
 
----
+
+<br>
+
 
 ## ♿ Validação de Acessibilidade e Contraste (WebAIM)
 
@@ -52,8 +56,8 @@ Os pares de cores utilizados em textos, botões e indicadores da interface foram
 | `#084C4C` sobre `#FC953E` | **4.40 : 1** | **AA** (Texto Grande / UI) | Destaques suaves, seleções e elementos ilustrativos |
 | `#084C4C` sobre `#F66B00` | **3.27 : 1** | **AA** (Texto Grande / UI) | Botões de ação rápida (`Conectar`, `Abrir`) e ícones de chamada |
 
-*(Anexar nesta pasta as capturas de tela dos testes realizados em [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)).*
 
+<br>
 
 
 ## 🔤 Tipografia
@@ -76,7 +80,7 @@ A escolha tipográfica combina quatro famílias gratuitas disponíveis no **Goog
 * **Características:** Fonte serifada contemporânea (*slab serif* suave) projetada especificamente para leitura confortável em telas digitais.
 * **Justificativa:** Empregada de forma pontual em citações de acolhimento, mensagens de boas-vindas e destaques informativos do tutorial, trazendo um tom mais humano e empático à comunicação.
 
-
+<br>
 
 ### Escala Tipográfica (Hierarquia no Figma)
 
@@ -91,6 +95,7 @@ A escolha tipográfica combina quatro famílias gratuitas disponíveis no **Goog
 | **Rótulo de Pictograma** | Atkinson Hyperlegible | Bold (`700`) | `14 px` | `20 px` | Legenda direta nos cartões de comunicação rápida (ex.: *"QUERO ÁGUA"*) |
 | **Legenda / Status** | Inter | Regular (`400`) | `12 px` | `16 px` | Indicadores `Online/Offline`, dicas auxiliares e barra de navegação |
 
+<br>
 
 ## 🔗 Referências Técnicas
 
