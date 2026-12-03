@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="design-interface/assets/banner-youtalking.png" width="320" alt="Logotipo YouTalking — Comunicador Contextual CAA" />
-  <h1>YouTalking — Design de Interface 💬</h1>
+  <h1>YouTalking — Design de Interface </h1>
+  <img width="486" height="324" alt="image" src="https://github.com/user-attachments/assets/3ffb9d13-f725-429f-8512-8bebab2ad850" />
   <p><strong>Trabalho Prático 3 (TP3) — Interação Humano-Computador (ICET/UFAM)</strong></p>
   <p>Protótipo interativo de alta fidelidade e identidade visual do comunicador contextual em Comunicação Aumentativa e Alternativa (CAA).</p>
   <p>
@@ -9,6 +9,8 @@
     <img src="https://img.shields.io/badge/Acessibilidade-WCAG%20%26%20CAA-00C68E?style=for-the-badge" alt="Acessibilidade" />
   </p>
 </div>
+
+<br>
 
 ## 📚 Informações Acadêmicas
 
