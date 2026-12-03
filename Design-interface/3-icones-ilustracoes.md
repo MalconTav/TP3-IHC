@@ -52,7 +52,7 @@ Para os controles de navegação e ações do sistema, foi adotada a biblioteca 
 ## 🖼️ Pictogramas de CAA e Ilustrações
 
 ### 1. Pictogramas de Comunicação (Pranchas Contextuais)
-* **Estilo Visual:** Figuras objetivas, de alto contraste, com fundo neutro branco (`#FFFFFF`), contorno escuro definido e foco exclusivo na ação ou objeto representado (sem elementos decorativos que distraiam o olhar).
+* **Estilo Visual:** Figuras objetivas, de alto contraste, com fundo neutro branco, contorno escuro definido e foco exclusivo na ação ou objeto representado (sem elementos decorativos que distraiam o olhar).
 * **Estrutura do Cartão:** Cada unidade comunicativa combina **Pictograma centralizado + Palavra/Frase curta na base + Saída de áudio ao toque**, inspirada no padrão internacional **ARASAAC** e otimizada para leitura rápida tanto pelo comunicador quanto pelo interlocutor.
 
 ### 2. Ilustrações Vetoriais (Fluxo de Onboarding)
@@ -75,3 +75,4 @@ Na **Engenharia Semiótica**, os ícones e ilustrações atuam como **signos est
 * **Material Symbols (Ícones de Interface):** [https://fonts.google.com/icons](https://fonts.google.com/icons)
 * **unDraw (Referência para Ilustrações Vetoriais):** [https://undraw.co/illustrations](https://undraw.co/illustrations)
 * **ARASAAC (Referência para Pictogramas de CAA):** [https://arasaac.org/](https://arasaac.org/)
+* **ITC bauhaus (Referencia para logo tipo);** https://letterformarchive.org/news/bauhaus-typefaces-part-one/
