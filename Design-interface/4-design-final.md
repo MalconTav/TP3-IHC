@@ -40,7 +40,7 @@ Conforme diretriz de usabilidade para primeiros acessos, o **Tutorial (Onboardin
 O fluxo principal consolida as decisões ergonômicas validadas nos *sketches* da **Versão A** (lista vertical com alvos amplos, navegação inferior ao alcance do polegar e ausência de atalhos que ocultem instruções críticas).
 
 <div align="center">
-  <img src="fluxo-principal-figma.png" width="90%" alt="Visão Geral do Fluxo Principal e Conexões de Prototipação no Figma" />
+  <img width="1920" height="1080" alt="MAPEAMENTO DE TELAS - HEURÍSTICAS DE NIELSEN pdf" src="https://github.com/user-attachments/assets/09941c6b-1d73-400a-82c3-f4d5debd00d9" />
   <p><em>Figura 2 — Mapa de telas e conexões interativas do fluxo principal no Figma Design.</em></p>
 </div>
 
