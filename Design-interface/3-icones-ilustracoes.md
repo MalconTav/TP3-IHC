@@ -7,7 +7,7 @@ Este documento apresenta a identidade visual (nome e logotipo) e o sistema icono
 ##  Nome e Logotipo
 
 <div align="center">
-  <img width="936" height="624" alt="Logo YouTalking de Comunicação Inclusiva" src="https://github.com/user-attachments/assets/b726ea1a-f229-4f33-b844-2bc3aaa59a07" />
+  <img width="736" height="524" alt="Logo YouTalking de Comunicação Inclusiva" src="https://github.com/user-attachments/assets/b726ea1a-f229-4f33-b844-2bc3aaa59a07" />
 
   <p><em>Figura 1 — Logotipo oficial do YouTalking: comunicação inclusiva, modular e sem barreiras.</em></p>
 </div>
@@ -37,8 +37,7 @@ Para os controles de navegação e ações do sistema, foi adotada a biblioteca 
 ## 🧩 Conjunto Visual de Ícones Principais
 
 <div align="center">
- <img width="876" height="468" alt="image" src="https://github.com/user-attachments/assets/33896279-b3f0-4d04-a025-d32744ae52b1" />
-
+ <img width="552" height="492" alt="image" src="https://github.com/user-attachments/assets/773638a4-07d6-4cda-b2be-59ec272da81e" />
   <p><em>Figura 2 — Biblioteca visual dos 10 ícones centrais do YouTalking (Linha superior: Navegação e Contextos; Linha inferior: Pareamento, Voz/IA, Modo Offline e Acessibilidade).</em></p>
 </div>
 
@@ -46,18 +45,24 @@ Para os controles de navegação e ações do sistema, foi adotada a biblioteca 
 
 ### Mapa de Consistência Semântica dos Ícones Principais
 
-| Posição na Grade | Ícone (Material Symbols) | Componente / Tela | Intenção Comunicada ao Usuário | Feedback / Resposta do Sistema |
+| Linha / Posição | Ícone na Grade | Componente / Tela | Intenção Comunicada ao Usuário | Feedback / Resposta do Sistema |
 | :---: | :--- | :--- | :--- | :--- |
-| **01** | `home` (Casa) | Barra de Navegação | Retornar à Tela Inicial de contextos e rotinas. | Ícone preenchido em Esmeralda Petróleo (`#05665D`) e destaque no rótulo *Início*. |
-| **02** | `local_hospital` (Cruz Médica) | Contexto: Hospital | Acessar pranchas de sintomas, dor, exames e atendimento médico. | Abre a prancha contextual de saúde com vocabulário e frases rápidas específicas. |
-| **03** | `restaurant` (Talheres) | Contexto: Restaurante | Acessar pedidos de alimentação, bebidas, restrições e pagamento. | Abre a prancha contextual gastronômica. |
-| **04** | `directions_bus` (Ônibus) | Contexto: Transporte | Comunicar destino, parada, bilhetagem e solicitações em deslocamento. | Abre a prancha contextual de mobilidade urbana. |
-| **05** | `groups` (Pessoas) | Contexto: Social | Iniciar cumprimentos, apresentações e interações cotidianas. | Abre a prancha contextual de convivência social. |
-| **06** | `qr_code_scanner` (Leitor QR) | Tela Inicial / Pareamento | Conectar dois dispositivos para diálogo remoto sem precisar entregar o aparelho. | Abre a câmera com guia de enquadramento e confirma conexão em Ciano Luminoso (`#18C9CA`). |
-| **07** | `volume_up` (Alto-falante) | Cartões de Mensagem / CAA | Reproduzir em voz sintetizada a frase ou pictograma selecionado pelo comunicador. | Destaque visual no cartão em Esmeralda (`#05665D`) durante a emissão do áudio. |
-| **08** | `mic` (Microfone) | Diálogo com IA | Captar a fala do interlocutor para tradução automática em pictogramas. | Animação de onda sonora ativa em Laranja Vibrante (`#F66B00`) durante a escuta. |
-| **09** | `cloud_off` (Nuvem Offline) | Cabeçalho / Pacotes Locais | Indicar operação sem internet e disponibilidade de pacotes locais baixados. | Badge em Laranja Terracota (`#C05600`) alertando modo offline ativo sem bloqueio de uso. |
-| **10** | `accessibility_new` (Acessibilidade) | Perfil / Configurações | Ajustar tamanho da fonte, alto contraste e velocidade da síntese de voz. | Aplica imediatamente as preferências visuais e sonoras em todas as telas. |
+| **L1 • 01** | **Acessibilidade** (Figura humana em círculo) | Perfil / Configurações | Acessar opções de acessibilidade visual, motora e sonora. | Abre os controles de tamanho de fonte, alto contraste e velocidade da síntese de voz. |
+| **L2 • 01** | **Audiodescrição (`AD`)** | Pranchas / Cartões de CAA | Ativar ou identificar descrição sonora detalhada dos elementos visuais. | Habilita a leitura descritiva em voz alta das figuras e ações na tela. |
+| **L2 • 02** | **Informação (`i`)** | Telas de Contexto / Perfil | Exibir detalhes, instruções de uso ou informações adicionais da tela. | Abre painel explicativo objetivo com orientações rápidas ao usuário. |
+| **L2 • 03** | **Ajuda (`?`)** | Cabeçalho / Tutorial | Solicitar suporte ou rever o funcionamento do aplicativo a qualquer momento. | Reabre as telas guiadas de introdução (*Tutorial 00–03*) ou dicas contextuais. |
+| **L2 • 04** | **Peça de Quebra-Cabeça (TEA)** | Identidade / Pranchas CAA | Representar o suporte ao Transtorno do Espectro Autista e a comunicação modular por blocos. | Identifica categorias e recursos adaptados para conforto sensorial e previsibilidade. |
+| **L3 • 01** | **Atendente / Profissional** (Busto formal) | Contextos (*Hospital* / *Restaurante*) | Identificar falas ou solicitações direcionadas ao atendente, médico ou garçom. | Contextualiza a mensagem para interlocutores externos durante o atendimento. |
+| **L3 • 02** | **Microfone Ativo** | Diálogo Bidirecional com IA | Captar a fala do interlocutor para tradução automática em pictogramas. | Animação de escuta ativa em Laranja Vibrante (`#F66B00`) durante a captação de voz. |
+| **L3 • 03** | **Microfone Silenciado** (Microfone riscado) | Diálogo Bidirecional com IA | Indicar que a captação de áudio está pausada ou indisponível no momento. | Bloqueia a gravação de voz e mantém o estado visual neutro até novo toque. |
+| **L3 • 04** | **Headset / Ouvinte** | Tela de Escolha de Perfil | Representar o papel `Sou ouvinte` (quem escuta e responde ao comunicador). | Seleciona o modo interlocutor com destaque em Esmeralda Petróleo (`#05665D`). |
+| **L3 • 05 – L4 • 05** | **Pictogramas de Alimentos** (Peixe, Frango, Pizza, Sorvete, Bolo, Cachorro-quente) | Contexto: Restaurante | Permitir que o comunicador selecione alimentos e pedidos específicos com um toque. | Insere o item na barra de *Ação Rápida* e reproduz o pedido em voz sintetizada. |
+| **L4 • 06** | **Sincronizar / Alternar Turno** (Setas circulares) | Diálogo Pareado / Tela Única | Alternar o turno de fala entre comunicador e ouvinte ou atualizar a sessão. | Inverte a orientação de leitura na *Tela Única Local* ou sincroniza as mensagens. |
+| **L4 • 07 – L5 • 01** | **Saída de Áudio / Volume** (Alto-falante baixo e alto) | Cartões de Mensagem / CAA | Reproduzir em voz sintetizada a frase selecionada pelo comunicador e ajustar intensidade. | Destaca o cartão em Esmeralda (`#05665D`) durante a emissão sonora. |
+| **L5 • 02** | **Localização** (Pino de mapa) | Tela Inicial (`Home`) | Ativar a *Sugestão por localização* para detectar o ambiente atual automaticamente. | Sugere prontamente a prancha do local (ex.: *Hospital* ou *Restaurante*). |
+| **L5 • 03** | **Usuário / Perfil** (Silhueta) | Barra de Navegação Inferior | Acessar dados da conta, preferências pessoais e rotinas salvas do comunicador. | Navega para a tela de perfil com ícone ativo em Petróleo Profundo (`#084C4C`). |
+| **L5 • 04** | **Sem Conexão / Wi-Fi Offline** (Sinal riscado) | Cabeçalho / Modo Contingência | Comunicar operação sem internet e disponibilidade dos pacotes locais baixados. | Exibe badge em Laranja Terracota (`#C05600`) mantendo o uso offline sem bloqueios. |
+| **L5 • 05** | **Dica / Sugestão Inteligente** (Lâmpada) | Pranchas / Sugestões Rápidas | Apresentar frases recomendadas pelo contexto ou histórico de rotina do usuário. | Destaca atalhos contextuais para agilizar a comunicação cotidiana. |
 
 <br>
 
