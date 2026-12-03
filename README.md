@@ -10,6 +10,23 @@
   </p>
 </div>
 
+## 📚 Informações Acadêmicas
+
+* **Universidade:** Universidade Federal do Amazonas (UFAM) — Instituto de Ciências Exatas e Tecnologia (ICET)
+* **Disciplina:** Interação Humano-Computador (IHC)
+* **Docente:** Prof. Dr. Andrey Rodrigues
+* **Atividade:** Trabalho Prático 3 (TP3) — Design de Interface
+
+<br>
+
+## 👥 Integrantes da Equipe
+
+1. Malcon Vinicios Tavares Vanlente
+2. Carlos Eduardo Costa da Silva
+3. Jean Carlos Silva de Sena
+4. Kathleen Carvalho Coimbra
+5. Endryw Silva Lucas
+6. Lucas Bina Paulo
 
                         
 ## 🎯 Sobre o Projeto 
