@@ -2,7 +2,7 @@
 
 Este documento apresenta o protótipo interativo de alta fidelidade desenvolvido no **Figma Design**, detalhando a arquitetura de telas, as transições configuradas e a coerência direta com os artefatos de modelagem produzidos anteriormente (Matriz CSD, Personas PATHY, Metamensagem, HTAs, Diagramas MoLIC e Sketches da Versão A).
 
----
+<br>
 
 ## 🔗 Acesso ao Protótipo Interativo (Figma Design)
 
@@ -13,7 +13,7 @@ No arquivo do Figma, a navegação está organizada em **dois fluxos independent
 1. **Fluxo 01 — Tutorial (Onboarding):** Sequência dedicada ao primeiro acesso, apresentando as funcionalidades centrais do sistema.
 2. **Fluxo 02 — Aplicação Principal:** Jornada completa de autenticação, seleção de papel (`Sou comunicador` / `Sou ouvinte`), escolha de contexto, pareamento via QR Code, comunicação com IA e contingência offline.
 
----
+<br>
 
 ## 🚀 Tutorial Inicial (Onboarding)
 
@@ -32,7 +32,7 @@ Conforme diretriz de usabilidade para primeiros acessos, o **Tutorial (Onboardin
 | **04** | **Mais compreensão, menos barreiras** | Explica a tradução bidirecional por Inteligência Artificial, que converte a fala do interlocutor em pictogramas na tela do comunicador. |
 | **05** | **Funciona mesmo sem internet** | Tranquiliza o usuário quanto à disponibilidade offline mediante pacotes locais baixados previamente, finalizando com o botão `Vamos lá!`. |
 
----
+<br>
 
 ## 🖥️ Fluxo Principal e Telas do Design Final
 
@@ -42,6 +42,8 @@ O fluxo principal consolida as decisões ergonômicas validadas nos *sketches* d
   <img src="fluxo-principal-figma.png" width="90%" alt="Visão Geral do Fluxo Principal e Conexões de Prototipação no Figma" />
   <p><em>Figura 2 — Mapa de telas e conexões interativas do fluxo principal no Figma Design.</em></p>
 </div>
+
+<br>
 
 ### Módulos e Telas Exportadas
 
@@ -71,7 +73,7 @@ O fluxo principal consolida as decisões ergonômicas validadas nos *sketches* d
   <p><em>Figura 3 — Detalhe das telas de Tela Inicial Contextual, Prancha de Pictogramas, Diálogo com IA e Modo Offline.</em></p>
 </div>
 
----
+<br>
 
 ## 🔄 Rastreabilidade: Coerência entre TP2 e Design Final
 
